@@ -1,11 +1,25 @@
-<<<<<<< HEAD
-# Warehouse-GatePass
-=======
 # Warehouse Gatepass App
 
 A Flutter-based application for managing warehouse gatepasses. Supports mobile (Android), desktop (Windows), and web platforms. The app allows security guards and warehouse staff to create, print, and manage gatepasses for goods movement in and out of the warehouse.
 
 ---
+
+## Status (as of 30 Nov 2026)
+
+- **Default branch:** `main`. **Last commit on it:** 27 Jul 2025.
+- **Open PRs:** 0.
+- **Summary:** Flutter app for warehouse gate passes with printing (Android, Windows, web).
+
+### Features built
+- Flutter app (`lib/`): gate pass CRUD, party master import from CSV/Excel, printing
+- Android, Windows and web targets
+
+### Left to build / known gaps
+- The old README had unresolved merge-conflict markers (fixed in this PR)
+- `gatepass.db` (a database file) is committed in this public repo; see Security flags
+- iOS not supported; only the default widget test; no CI
+
+> This status section was added on 30 Nov 2026 from a review of the code, docs and open PRs. The rest of this README is the existing documentation, kept as it was.
 
 ## Platform Support
 
@@ -155,4 +169,34 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Support
 
 For support, email karan@karaninfosys.com or create an issue in the repository.
->>>>>>> 7000191 (Initial commit)
+
+## Tech stack
+
+Flutter (Dart), SQLite.
+
+## Deployment
+
+Not documented in the repo.
+
+## Project structure
+
+- `README.md`
+- `analysis_options.yaml`
+- `android/`
+- `assets/`
+- `devtools_options.yaml`
+- `gatepass.db`
+- `lib/`
+- `pubspec.lock`
+- `pubspec.yaml`
+- `test/`
+- `web/`
+- `windows/`
+
+## Open PRs
+
+None open as of 30 Nov 2026.
+
+## Ownership
+
+Maintained by Karan Bhatt / Ideentrix.
